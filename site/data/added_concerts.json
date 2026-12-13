@@ -1,3 +1,13 @@
 {
- "concerts": []
+ "concerts": [
+  {
+   "id": "kartik-fine-arts-2026-12-13-1900-tnskrishna",
+   "sabha_id": "kartik-fine-arts",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "artist": "TNS KRISHNA",
+   "accompanists": "Sherthalai R Ananthakrishnan - Mridangam",
+   "source": "rasika"
+  }
+ ]
 }
